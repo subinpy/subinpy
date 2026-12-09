@@ -4,10 +4,10 @@
 
 
 ### 🧑🏻‍💻 About Me
+- 🌐 **Homepage**: [subinpy.github.io](https://subinpy.github.io)
 - 🎓 **Ph.D. Student** at [Sungkyunkwan University (SKKU) RISE LAB](https://rise.skku.edu), Dept. of Intelligent Robotics (Starting March 2026).
 - 🎓 **M.S.** in Intelligent Robotics, Sungkyunkwan University
 - 🏢 **Researcher** at Korea Institute of Industrial Technology (KITECH) (Since March 2024)
-- 🌐 **Homepage**: [subinpy.github.io](https://subinpy.github.io)
 
 ---
 
