@@ -96,7 +96,7 @@
 ### 📫 Contact
 <p>
   <a href="https://subinpy.github.io"><img src="https://img.shields.io/badge/Homepage-1F5FBF?style=flat-square&logo=githubpages&logoColor=white"/></a>
-  <a href="mailto:sue4084@skku.edu"><img src="https://img.shields.io/badge/SKKU-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a>
+  <a href="mailto:sue4084@g.skku.edu"><img src="https://img.shields.io/badge/SKKU-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a>
   <a href="mailto:sue4084@kitech.re.kr"><img src="https://img.shields.io/badge/KITECH-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a>
 </p>
 
