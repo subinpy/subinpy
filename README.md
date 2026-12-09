@@ -7,6 +7,7 @@
 - 🎓 **Ph.D. Student** at [Sungkyunkwan University (SKKU) RISE LAB](https://rise.skku.edu), Dept. of Intelligent Robotics (Starting March 2026).
 - 🎓 **M.S.** in Mechanical Engineering, Sungkyunkwan University
 - 🏢 **Researcher** at Korea Institute of Industrial Technology (KITECH) (Since March 2024)
+- 🌐 **Homepage**: [subinpy.github.io](https://subinpy.github.io)
 
 ---
 
@@ -93,6 +94,7 @@
 
 ### 📫 Contact
 <p>
+  <a href="https://subinpy.github.io"><img src="https://img.shields.io/badge/Homepage-1F5FBF?style=flat-square&logo=githubpages&logoColor=white"/></a>
   <a href="mailto:sue4084@skku.edu"><img src="https://img.shields.io/badge/SKKU-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a>
   <a href="mailto:sue4084@kitech.re.kr"><img src="https://img.shields.io/badge/KITECH-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a>
 </p>
